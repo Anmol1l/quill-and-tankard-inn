@@ -1,7 +1,4 @@
-const main = document.querySelector('main');
-const content = document.createElement('div');
-content.id = 'content';
-main.appendChild(content);
+const content = document.querySelector('#content');
 
 const name = document.createElement('h1');
 name.textContent = "Quill and Tankard";
