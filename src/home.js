@@ -1,12 +1,12 @@
-const content = document.querySelector('#content');
+const contentHome = document.querySelector('#content');
 
 const name = document.createElement('h1');
 name.textContent = "Quill and Tankard";
-content.appendChild(name);
+contentHome.appendChild(name);
 
 const mainText = document.createElement('div');
 mainText.className = 'main-text';
-content.appendChild(mainText);
+contentHome.appendChild(mainText);
 
 const p1 = document.createElement('p');
 p1.textContent = "Welcome to the Quill and Tankard—Oldtown's legendary riverside inn for over six hundred years.";
@@ -20,7 +20,7 @@ const quote = document.createElement('p');
 quote.classList = 'quote';
 quote.textContent = "Pouring inspiration for the realm's greatest maesters for over six hundred years."
 
-content.appendChild(quote)
+contentHome.appendChild(quote)
 
-const buttonMain = document.querySelector("nav > button")
-buttonMain.style.borderBottom = "none";
+const buttonHome = document.querySelector("nav > button")
+buttonHome.style.borderBottom = "none";
