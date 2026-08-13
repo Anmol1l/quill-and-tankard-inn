@@ -20,6 +20,11 @@
     margin: 0px;
 }
 
+::selection {
+    background-color: #5d322358;
+    color: #e9e3e3;
+}
+
 body {
     display: grid;
     grid-template-rows: 50px 1fr;
@@ -44,6 +49,8 @@ nav button {
     border-bottom: 4px solid #5d3223;
     padding: 10px 25px;
     background-color: #e6c08b;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #5d3223;
 }
 
 main {
@@ -95,7 +102,7 @@ main::before {
 
 }
 
-.main-text {
+#home {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -113,7 +120,7 @@ main::before {
 
 /* menu and Lodgings section */
 
-#content .menu h1,
+#content #menu h1,
 #Lodgings h1 {
     font-family: 'Cinzel Decorative';
     font-weight: 800;

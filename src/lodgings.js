@@ -1,7 +1,9 @@
-const contentLodgings = document.querySelector('#content');
-contentLodgings.innerHTML = `
+export default function createLodgings() {
 
-<div id="lodgings">
+    const contentLodgings = document.querySelector('#content');
+    contentLodgings.innerHTML = `
+
+        <div id="lodgings">
                 <h1>Lodgings</h1>
                 <div class="items">
                     <p>Common room</p>
@@ -17,7 +19,16 @@ contentLodgings.innerHTML = `
                     <p>5 stags/night</p>
 
                 </div>
-</div> `;
+        </div> `;
 
-const buttonLodgings = document.querySelector("nav > button+button+button");
-buttonLodgings.style.borderBottom = "none";
+    const homeBtn = document.querySelector('#home-btn');
+    const menuBtn = document.querySelector('#menu-btn');
+    const lodgingsBtn = document.querySelector('#lodgings-btn');
+    const aboutBtn = document.querySelector('#about-btn');
+
+    homeBtn.style.borderBottom = "4px solid #5d3223";
+    menuBtn.style.borderBottom = "4px solid #5d3223";
+    lodgingsBtn.style.borderBottom = "none";
+    aboutBtn.style.borderBottom = "4px solid #5d3223";
+
+}

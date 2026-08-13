@@ -1,8 +1,9 @@
-const contentMain = document.querySelector('#content')
+export default function createMenu() {
+    const contentMain = document.querySelector('#content')
 
 
-contentMain.innerHTML = `
-<div class="menu">
+    contentMain.innerHTML = `
+        <div id="menu">
                 <div class="cellar">
                     <h1>From The Cellar</h1>
                     <div class="items">
@@ -64,7 +65,15 @@ contentMain.innerHTML = `
                     </div>
 
                 </div>
-</div>`;
+        </div>`;
 
-const buttonMain = document.querySelector("nav > button+button");
-buttonMain.style.borderBottom = "none";
+    const homeBtn = document.querySelector('#home-btn');
+    const menuBtn = document.querySelector('#menu-btn');
+    const lodgingsBtn = document.querySelector('#lodgings-btn');
+    const aboutBtn = document.querySelector('#about-btn');
+
+    homeBtn.style.borderBottom = "4px solid #5d3223";
+    menuBtn.style.borderBottom = "none";
+    lodgingsBtn.style.borderBottom = "4px solid #5d3223";
+    aboutBtn.style.borderBottom = "4px solid #5d3223";
+}

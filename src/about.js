@@ -1,6 +1,8 @@
-const contentAbout = document.querySelector('#content');
-contentAbout.innerHTML = `
-<div id="about">
+export default function createAbout() {
+
+    const contentAbout = document.querySelector('#content');
+    contentAbout.innerHTML = `
+        <div id="about">
                 <h1>About Us</h1>
                 <div class="para">
                     <h2>Six hundred years of good company</h2>
@@ -67,7 +69,15 @@ contentAbout.innerHTML = `
                     <p class="quote">Pouring inspiration for the realm's greatest maesters for over six hundred years.</p>
                 </div>
 
-</div>`;
+        </div>`;
 
-const buttonAbout = document.querySelector("nav > button+button+button+button");
-buttonAbout.style.borderBottom = "none";
+    const homeBtn = document.querySelector('#home-btn');
+    const menuBtn = document.querySelector('#menu-btn');
+    const lodgingsBtn = document.querySelector('#lodgings-btn');
+    const aboutBtn = document.querySelector('#about-btn');
+
+    homeBtn.style.borderBottom = "4px solid #5d3223";
+    menuBtn.style.borderBottom = "4px solid #5d322";
+    lodgingsBtn.style.borderBottom = "4px solid #5d3223";
+    aboutBtn.style.borderBottom = "none";
+}
