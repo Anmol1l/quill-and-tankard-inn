@@ -1,5 +1,5 @@
 {
-  "name": "restaurant-page",
+  "name": "quill-and-tankard-inn",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Anmol1l/restaurant-page.git"
+    "url": "git+https://github.com/Anmol1l/quill-and-tankard-inn.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/Anmol1l/restaurant-page/issues"
+    "url": "https://github.com/Anmol1l/quill-and-tankard-inn/issues"
   },
-  "homepage": "https://github.com/Anmol1l/restaurant-page#readme",
+  "homepage": "https://github.com/Anmol1l/quill-and-tankard-inn#readme",
   "devDependencies": {
     "css-loader": "^7.1.4",
     "html-webpack-plugin": "^5.6.8",
