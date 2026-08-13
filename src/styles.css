@@ -111,9 +111,10 @@ main::before {
     font-style: italic;
 }
 
-/* menu section */
+/* menu and Lodgings section */
 
-#content .menu h1 {
+#content .menu h1,
+#Lodgings h1 {
     font-family: 'Cinzel Decorative';
     font-weight: 800;
     font-size: 2rem;
