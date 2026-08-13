@@ -86,7 +86,7 @@ main::before {
 
 /* home section */
 
-#content h1 {
+#content h1{
     font-weight: 900;
     font-size: 3rem;
     text-align: center;
@@ -136,4 +136,34 @@ main::before {
     grid-column: 1;
     font-size: 1rem;
     margin: 8px 0px;
+}
+
+
+/* about section */
+
+#about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#about h2 {
+    font-weight: 600;
+    font-size: 1.2rem;
+    font-family: 'Cinzel Decorative';
+}
+
+#about p {
+    font-weight: 200;
+    font-size: 1rem;
+}
+
+.para p strong {
+    font-weight: bold;
+}
+
+#about .para {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
